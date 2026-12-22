@@ -11,7 +11,7 @@ Building deterministic harnesses, context hierarchies, and verification primitiv
 #### Selected Writing (`AI Engineering`)
 
 - [Event-Driven Coding Agents: From Finite State Machines to Runtime Semantic Reconciliation](https://jituanlin.github.io/blog/en/zero-fsm-agent-workflow/) ([中文](https://jituanlin.github.io/blog/zero-fsm-agent-workflow/)) *(Zero-FSM workflows, narrow gates & append-only situational ledgers)*
-- [把不确定性关进确定性铁轨：基于 Rust 与 MCP 构建企业级 AI 研发外围底座](https://jituanlin.github.io/blog/deterministic-rails-rust-mcp-harness/) *(13 orthogonal Rust crates, zero-baseline DOM geometry probe & `ResultUnknown` readback)*
+- [Wrapping Uncertainty in Deterministic Rails: Building an Enterprise Coding Agent Harness with Rust and MCP](https://jituanlin.github.io/blog/en/deterministic-rails-rust-mcp-harness/) ([中文](https://jituanlin.github.io/blog/deterministic-rails-rust-mcp-harness/)) *(13 orthogonal Rust crates, zero-baseline DOM geometry probe & `ResultUnknown` readback)*
 - [苦涩的教训——从代码膨胀到大公司病](https://jituanlin.github.io/blog/bitter-lesson-code-bloat-to-enterprise-process/) *(Controlled A/B harness ablation & Sutton's Bitter Lesson in agent engineering)*
 
 ---
