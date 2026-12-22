@@ -10,10 +10,10 @@ Building deterministic harnesses, context hierarchies, and verification primitiv
 
 #### Selected Writing (`AI Engineering`)
 
-- [事件驱动型 Coding Agent 的架构权衡：从有限状态机到运行时语义调和](https://jituanlin.github.io/blog/zero-fsm-agent-workflow/) *(Zero-FSM workflows, narrow gates & append-only situational ledgers)*
+- [Event-Driven Coding Agents: From Finite State Machines to Runtime Semantic Reconciliation](https://jituanlin.github.io/blog/en/zero-fsm-agent-workflow/) ([中文](https://jituanlin.github.io/blog/zero-fsm-agent-workflow/)) *(Zero-FSM workflows, narrow gates & append-only situational ledgers)*
 - [把不确定性关进确定性铁轨：基于 Rust 与 MCP 构建企业级 AI 研发外围底座](https://jituanlin.github.io/blog/deterministic-rails-rust-mcp-harness/) *(13 orthogonal Rust crates, zero-baseline DOM geometry probe & `ResultUnknown` readback)*
 - [苦涩的教训——从代码膨胀到大公司病](https://jituanlin.github.io/blog/bitter-lesson-code-bloat-to-enterprise-process/) *(Controlled A/B harness ablation & Sutton's Bitter Lesson in agent engineering)*
 
 ---
 
-Essays & RSS: **[jituanlin.github.io](https://jituanlin.github.io)** · WeChat Official Account (微信公众号): **波登**
+Essays: **[jituanlin.github.io](https://jituanlin.github.io)** ([English](https://jituanlin.github.io/blog/en/) · [RSS EN](https://jituanlin.github.io/feed-en.xml) / [ZH](https://jituanlin.github.io/feed.xml)) · WeChat Official Account (微信公众号): **波登**
